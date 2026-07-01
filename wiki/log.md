@@ -1,0 +1,2 @@
+## [2026-07-01] ingest | raw/RAG complete guide.pdf | wiki/rag.md, wiki/rag-implementation.md, wiki/rag-optimization.md, wiki/rag-evaluation.md (sha256:B49EA72F821B278869DB270A0EF9318881E707BBD75BA6CE35686E156999EC8B)
+## [2026-07-01] ingest | raw/RAG complete guide.pdf | wiki/rag.md, wiki/rag-optimization.md, wiki/agentic-rag.md (sha256:F1117E485D4916ED4AF88A598E564821ECA7D91EC962FF908A8F085D769C5B8C)
