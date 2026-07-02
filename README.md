@@ -60,6 +60,9 @@ Inside the Codex session, use plain language:
 
 ## Notes
 
+- `wiki/log.md` tracks a sha256 hash per ingested source, so editing a file
+  in `raw/` and re-running ingest correctly picks up the change instead of
+  skipping it as "already processed."
 - Skills are global (`~/.codex/skills/`) — if you create additional wiki
   projects elsewhere, you only need `AGENTS.md`, `raw/`, and `wiki/` in the
   new folder; re-run `install-skills.sh` only if you've edited a skill.
