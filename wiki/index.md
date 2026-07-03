@@ -11,3 +11,5 @@ wiki/vector-search-techniques.md - Overview of vector search purpose, four named
 
 wiki/genai-rag-agents-stack.md - Four-layer overview showing how GenAI, RAG, agents, and multi-agent systems build on each other.
 wiki/agent-types-and-multi-agent.md - Agent patterns, multi-agent architectures, communication models, and tradeoffs from the GenAI primer.
+
+wiki/optimization-metric-mapping.md - Mapping of RAG optimization strategies to the evaluation metrics they are most likely to improve, with a suggested investment order.

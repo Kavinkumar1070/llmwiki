@@ -25,3 +25,9 @@ Every wiki/ page starts with YAML frontmatter:
   presence in log.md is not enough, the hash must also match.
 - wiki/index.md is the first thing to read when answering a query — only open
   individual pages after checking it.
+
+## Filed-back pages (from wiki-query)
+- These have no raw/ source. Use `sources: [wiki/ page paths this was derived from]`
+  instead of raw/ paths, and set frontmatter `derived_from_query: true`.
+- Log entry format: `## [YYYY-MM-DD] query | <topic> | derived from: <wiki pages> | <new page path>`
+  (no sha256 — there is no raw/ file to hash).
